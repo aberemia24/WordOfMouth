@@ -1,0 +1,29 @@
+name: Something is broken
+description: An error, a wrong receipt, a card that shows up when it shouldn't
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please leave player names out**, and hide them in screenshots."
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what did you see?
+      description: If the addon got a trade wrong, say what each side gave.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error text
+      description: From BugSack, if you use it. Remove player names.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      description: You can see it in the game's AddOns list.
+  - type: input
+    id: language
+    attributes:
+      label: Game language

@@ -1,0 +1,11 @@
+name: I have an idea
+description: Something you'd like Word of Mouth to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and when would you use it?
+      description: Please leave player names out.
+    validations:
+      required: true
